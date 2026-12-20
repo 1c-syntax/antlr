@@ -6,10 +6,10 @@ plugins {
     `maven-publish`
     jacoco
     id("cloud.rio.license") version "0.18.0"
-    id("me.qoomon.git-versioning") version "6.4.4"
-    id("org.jreleaser") version "1.21.0"
-    id("org.sonarqube") version "7.2.2.6593"
-    id("io.freefair.lombok") version "9.2.0"
+    id("me.qoomon.git-versioning") version "7.0.0"
+    id("org.jreleaser") version "1.27.0"
+    id("org.sonarqube") version "7.6.0.18749"
+    id("io.freefair.lombok") version "9.8.3"
 }
 
 repositories {
@@ -43,15 +43,15 @@ gitVersioning.apply {
 
 dependencies {
     implementation("org.antlr:ST4:4.3.4")
-    implementation("commons-io:commons-io:2.21.0")
+    implementation("commons-io:commons-io:2.22.0")
     implementation("org.abego.treelayout:org.abego.treelayout.core:1.0.3")
 
-    implementation("io.github.1c-syntax:utils:0.6.3")
-    api("org.jspecify:jspecify:1.0.0")
+    implementation("io.github.1c-syntax:utils:0.10.2")
+    api("org.jspecify:jspecify:1.0.1")
 
-    compileOnly("com.ibm.icu:icu4j:78.2")
+    compileOnly("com.ibm.icu:icu4j:79.1")
 
-    testImplementation(platform("org.junit:junit-bom:6.0.3"))
+    testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter-params")
     testImplementation("org.assertj:assertj-core:3.27.7")
 
